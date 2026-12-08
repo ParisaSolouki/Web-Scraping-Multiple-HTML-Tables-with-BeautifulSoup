@@ -1,68 +1,132 @@
-# 🧩 Web Scraping Multiple HTML Tables with BeautifulSoup
+# 🌍 City Tourism – Data Extraction & Integration
 
-## Project Overview
+## 📌 Project Overview
 
-This project demonstrates a complete web scraping and data preparation workflow using Python.  
-The main goal is to extract structured data from **multiple HTML tables**, clean and standardize the data, merge related datasets, and generate a final dataset ready for analysis.
+This mini project focuses on extracting, cleaning, and integrating tourism data from multiple HTML tables using Python, BeautifulSoup, and pandas.
 
-The project focuses on tourism statistics of major cities, enriched with reference links and image URLs.
+The project combines independently collected data into a unified, structured dataset containing tourism statistics, reference links, and image URLs for major cities.
 
-## Project Objectives
+---
 
-- Scrape data from multiple HTML tables using BeautifulSoup
-- Extract tourism statistics for major cities
-- Clean and convert numeric values into analysis-ready formats
-- Safely handle missing or optional HTML elements
-- Merge multiple datasets into a single unified table
-- Export the final cleaned dataset as a CSV file
+## 🎯 Project Objectives
 
-## Data Description
+- Extract structured data from multiple HTML tables
+- Collect tourism statistics for major cities
+- Clean and standardize extracted data
+- Convert numeric values into analysis-ready formats
+- Handle missing or optional HTML elements
+- Integrate related datasets into a unified table
+- Export the final dataset for further analysis
 
-The dataset includes the following information:
+---
 
-- City – Name of the city  
-- Country – Country of the city  
-- Visitors (Millions) – Number of visitors  
-- Wikipedia_URL – Reference link for each city  
-- Image_URL – Image link associated with each city  
+## 🧠 Key Techniques
 
-All data is extracted from structured HTML content.  
+- Web scraping
+- HTML parsing
+- Data extraction
+- Data cleaning and standardization
+- Missing value handling
+- Data transformation
+- Data integration
+- Left joins
+- CSV export
+
+---
+
+## 🔍 Data Source
+
+The data is collected directly from structured HTML tables containing city tourism statistics and related reference information.
+
 No external APIs are used in this project.
 
-## Tools & Libraries Used
+---
 
-- Python
-- BeautifulSoup (bs4)
-- Pandas
+## 📊 Data Description
 
+The final dataset contains the following fields:
 
-## Project Structure
+| Field | Description |
+|---|---|
+| City | Name of the city |
+| Country | Country in which the city is located |
+| Visitors (Millions) | Number of visitors in millions |
+| Wikipedia_URL | Reference link for each city |
+| Image_URL | Image URL associated with each city |
+
+---
+
+## 🛠 Tools & Technologies
+
+- **Python** — Data extraction and processing
+- **BeautifulSoup** — HTML parsing and data extraction
+- **pandas** — Data cleaning, transformation, and integration
+- **Jupyter Notebook** — Project development and documentation
+
+---
+
+## 🔄 Project Workflow
+
+### 1. Data Extraction
+
+- Parse HTML content using BeautifulSoup
+- Identify relevant HTML tables
+- Extract tourism statistics and reference information
+- Organize extracted records into separate datasets
+
+### 2. Data Cleaning & Preparation
+
+- Clean extracted text fields
+- Standardize data formats
+- Convert visitor statistics into numeric values
+- Handle missing or optional HTML elements
+
+### 3. Data Integration
+
+- Identify common fields across datasets
+- Merge related datasets using left joins
+- Combine tourism statistics with reference and image URLs
+
+### 4. Data Export
+
+- Organize the integrated data into a structured pandas DataFrame
+- Export the final dataset to CSV for further analysis
+
+---
+
+## 📁 Project Structure
 
 ```text
-Web-Scraping-Multiple-HTML-Tables-with-BeautifulSoup/
+city-tourism-data-extraction/
 │
 ├── city_tourism_web_scraping.ipynb
-├── final_city_tourism_dataset.csv
 └── README.md
 ```
 
+### File Description
 
-## Project Workflow
+- **city_tourism_web_scraping.ipynb**  
+  Jupyter Notebook containing HTML parsing, data extraction, cleaning, transformation, integration, and CSV export.
 
-1. Parse raw HTML content using BeautifulSoup  
-2. Extract data from multiple independent HTML tables  
-3. Clean numeric values and handle missing data  
-4. Merge datasets using left joins  
-5. Export the final dataset as a CSV file  
+- **README.md**  
+  Project documentation, objectives, and workflow overview.
 
-## Output
+---
 
-The final dataset is saved as:
+## 📤 Output
 
-final_city_tourism_dataset.csv
+The final integrated dataset is exported as:
 
+`final_city_tourism_dataset.csv`
 
-## Author
+The dataset provides structured tourism statistics enriched with city reference links and image URLs.
 
-Parisa Solouki Shahrezaie
+---
+
+## 📋 Project Summary
+
+This project demonstrates a web scraping and data integration workflow, from extracting information from multiple HTML tables to preparing a unified, analysis-ready dataset.
+
+The resulting dataset provides a foundation for further analysis of tourism statistics across major cities and countries.
+
 
